@@ -62,10 +62,10 @@ LEDs → ESP32
 4. Calibrate the load cell (empty box, then full box)
 5. The system starts monitoring automatically
 
-## Contributors
+## author
 
 - [Khushi Sharma](https://github.com/khuushiiii)
-- [Vihan Wadhawan](https://github.com/vihanwadhawan)
+
 
 ## License
 
